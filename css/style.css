@@ -1,0 +1,304 @@
+@charset "utf-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.inner {
+  width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+
+/* header */
+header {
+  background: #fff;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+header i {
+  color: #777;
+}
+.contact-btn {
+  background: #6ba7eb;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.contact-btn:hover {
+  color: #333;
+}
+
+
+/* keyvisual */
+.keyvisual {
+  background: url(images/keyvisual/keyvisual.jpg) center/cover no-repeat;
+  padding: 400px 0;
+  background-image: url("../images/wave.png");
+  background-repeat: repeat-x;
+  background-position: 0 0;
+
+}
+.keyvisual h1 {
+  font-size: 65px;
+  font-weight: 700;
+  color: #6ba7eb;
+}
+.keyvisual p {
+  margin-top: 30px;
+  font-size: 40px;
+  font-weight: 700;
+  color: #fff;
+}
+
+
+/* news */
+.news {
+  background: #e3f2fd;
+  padding-top: 50px;
+}
+.news img {
+  width: 250px;
+}
+.news h2 {
+  margin: 20px 0 35px;
+  font-size: 40px;
+  letter-spacing: 10px;
+}
+.news p {
+  font-size: 15px;
+  line-height: 18px;
+  word-break: break-all;
+}
+
+
+/* skills */
+.skills {
+  background: #fff;
+  padding-top: 50px;
+}
+.skills h2 {
+  font-size: 40px;
+  letter-spacing: 10px;
+}
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+.skills-list a img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+.skills-list a img:hover {
+  opacity: 1;
+}
+
+
+/* plan */
+.plan {
+  background: #d0dfea;
+  padding: 50px 0;
+}
+.plan h2 {
+  margin-bottom: 50px;
+  font-size: 40px;
+  letter-spacing: 10px;
+}
+.plan-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.plan-table th {
+  background: #6ba7eb;
+  padding: 10px;
+  font-size: 16px;
+  line-height: 26px;
+  border-left: 2px solid #fff;
+}
+.plan-table td {
+  padding: 10px;
+  font-size: 16px;
+  line-height: 26px;
+}
+.plan-table tr:nth-child(odd) td {
+  background: #f9f9f9;
+}
+.plan-table tr:nth-child(even) td {
+  background: #e0efff;
+}
+.plan-table td:first-child {
+  font-weight: bold;
+}
+
+
+/* sns */
+.sns {
+  background: #e3f2fd;
+  padding: 200px 0;
+}
+.sns-inner {
+  display: flex;
+  justify-content: space-between;
+}
+.sns a {
+  width: 185px;
+  padding: 25px 0;
+  color: #8c8c8c;
+  font-size: 40px;
+  overflow: hidden;
+  transition: 0.5s;
+}
+.sns a:hover {
+  background: #fff;
+}
+
+
+/* footer */
+footer {
+  background: #cfd8dc;
+  text-align: center;
+}
+footer p {
+  padding: 25px 0;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+
+/* TAB */
+@media (max-width: 1199px) {
+
+  /* keyvisual */
+  .keyvisual {
+    padding: 250px 0;
+  }
+
+  /* news */
+  .news {
+    padding: 50px 0;
+  }
+
+  /* skills */
+  .skills-list {
+    display: block;
+  }
+
+  .skills-list a {
+    display: block;
+  }
+
+  .skills-list a img {
+    width: 100%;
+    height: auto;
+  }
+
+  .skills-list a:nth-child(4n-1) {
+    margin-bottom: 80px;
+  }
+
+}
+
+
+
+
+/* SP */
+@media (max-width: 767px) {
+
+  /* header */
+  .contact-btn {
+    display: none;
+  }
+
+  .header-inner::after {
+    content: "☰";
+    font-size: 30px;
+    cursor: pointer;
+  }
+
+
+  /* keyvisual */
+  .keyvisual {
+    padding: 200px 0;
+  }
+
+  .keyvisual h1 {
+    font-size: 40px;
+  }
+
+  .keyvisual p {
+    font-size: 30px;
+  }
+
+
+  /* news */
+  .news .inner {
+    display: block;
+  }
+
+  .news img {
+    width: 100%;
+  }
+
+
+  /* skills */
+  .skills-list {
+    display: block;
+  }
+
+  .skills-list a {
+    display: block;
+  }
+
+  .skills-list a img {
+    width: 100%;
+    height: auto;
+  }
+
+  .skills-list a:nth-child(4n-1) {
+    margin-bottom: 80px;
+  }
+
+  .skills-list a:last-child {
+    margin-bottom: 0;
+  }
+
+
+  /* plan */
+  .plan-table th {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .plan-table td {
+    font-size: 12px;
+  }
+
+
+  /* sns */
+  .sns {
+    padding: 50px 0;
+  }
+
+  .sns-inner {
+    flex-direction: column;
+  }
+
+  .sns a {
+    width: 100%;
+    padding: 50px 15px;
+  }
+
+}
+
